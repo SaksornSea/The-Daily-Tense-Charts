@@ -12,7 +12,7 @@
         <header>
             <div class="logo">The Daily tense Charts</div>
             <p class="subtitle">I hate my english teacher.. So I decided to make this website to remember his unique tense charts (and teaching style).</p>
-            <p class="subtitle">Open source version coming soon..</p>
+            <p class="subtitle"><a id="github" href="https://github.com/SaksornSea/The-Daily-Tense-Charts/">Now open source!</a></p>
         </header>
 
         <nav>

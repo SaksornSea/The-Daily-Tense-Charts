@@ -284,3 +284,8 @@ nav a.active {
     right: 0.5rem;
   }
 }
+
+#github {
+  pointer-events: auto;
+  color: var(--text-muted);
+}
