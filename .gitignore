@@ -1,0 +1,10 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Project specific
+irregular-verbs.pdf
+*.log
+
+# Sensitive/Local (None currently)
+# .env
