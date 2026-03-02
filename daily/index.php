@@ -28,7 +28,7 @@ $verbs = [
     'yawn', 'yell', 'yield',
     'zip', 'zoom'
 ];
-$subjects = ['I', 'We', 'They', 'He', 'She', 'You', 'The student', 'The teacher', 'The AI'];
+$subjects = ['I', 'We', 'They', 'He', 'She', 'You', 'The student', 'The teacher', 'T.David', 'The AI'];
 
 // Seed random with today's date (YYYYMMDD)
 $dateSeed = date('Ymd');
